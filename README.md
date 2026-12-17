@@ -1,10 +1,12 @@
 # Betchrys
 
+**Electron · JavaScript · HTML/CSS · Node.js**
+
 App desktop de gestão financeira para quem administra uma banca dividida em várias plataformas. Ele junta numa tela só o dinheiro que está na carteira, o saldo de cada conta, as operações em aberto e o resultado do mês, com lucro, ROI e taxa de acerto calculados sozinhos.
 
 ![Tela inicial do Betchrys](imagens/inicio.png)
 
-Fiz o Betchrys para mim, para controlar minha banca de apostas esportivas. Eu fazia tudo em planilha e vivia perdendo a conta de quanto dinheiro tinha em cada casa. O foco do app é a parte financeira: saber onde está cada real e se o resultado está de fato positivo. Uso todo dia desde a primeira versão, e foi usando que ele chegou à versão 30.
+Fiz o Betchrys para mim, para controlar minha banca de apostas esportivas. Eu fazia tudo em planilha e vivia perdendo a conta de quanto dinheiro tinha em cada casa. O foco do app é a parte financeira: saber onde está cada real e se o resultado está de fato positivo. Uso desde a primeira versão, e foi usando que ele chegou à versão 30.
 
 ## O que ele faz
 
